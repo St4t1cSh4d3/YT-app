@@ -1,18 +1,15 @@
 {
   "name": "youtube-ios-app",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Capacitor iOS YouTube App",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "sync": "npx cap sync ios"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
-    "@capacitor/cli": "^9.2.1",
-    "@capacitor/core": "^9.2.1",
-    "@capacitor/ios": "^9.2.1"
+    "@capacitor/core": "^9.0.0",
+    "@capacitor/ios": "^9.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.0.0"
   }
 }
